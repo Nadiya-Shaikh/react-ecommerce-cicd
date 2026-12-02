@@ -13,6 +13,10 @@ describe("E-commerce Product Tests", () => {
     const ids = products.map(product => product.id);
     assert.equal(new Set(ids).size, ids.length);
   });
+  
+  it("demonstrates a failing test", () => {
+  assert.equal(2 + 2, 5);
+});
 
   it("should have valid product names and prices", () => {
     products.forEach(product => {
